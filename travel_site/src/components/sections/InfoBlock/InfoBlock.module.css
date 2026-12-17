@@ -1,0 +1,17 @@
+.info {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.subtitle {
+  margin: 8px 0 30px;
+  color: #5b6770;
+}
+
+.list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  text-align: left;
+}
