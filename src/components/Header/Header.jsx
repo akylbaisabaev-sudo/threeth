@@ -1,4 +1,4 @@
-import styles from './Header.module.css'
+import styles from './style.module.css'
 
 const Header = ({ logo, firstLink, secondLink }) => {
   const logLink = (name) => {

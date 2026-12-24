@@ -1,7 +1,7 @@
-import Header from '../layout/Header/Header'
-import Footer from '../layout/Footer/Footer'
-import HeroBlock from '../sections/HeroBlock/HeroBlock'
-import InfoBlock from '../sections/InfoBlock/InfoBlock'
+import Header from './components/Header/Header'
+import Footer from './components/Footer/Footer'
+import HeroBlock from './components/HeroBlock/HeroBlock'
+import InfoBlock from './components/InfoBlock/InfoBlock'
 import styles from './App.module.css'
 
 const App = () => {

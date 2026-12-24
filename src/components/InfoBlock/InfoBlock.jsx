@@ -1,8 +1,8 @@
-import Card from '../../ui/Card/Card'
-import mountains from '../../../assets/images/mountains.svg'
-import sea from '../../../assets/images/sea.svg'
-import city from '../../../assets/images/city.svg'
-import styles from './InfoBlock.module.css'
+import Card from '../Card/Card'
+import mountains from '../../assets/image/mountains.svg'
+import sea from '../../assets/image/sea.svg'
+import city from '../../assets/image/city.svg'
+import styles from './style.module.css'
 
 const tours = [
   { id: 1, name: 'Горы Алтая', description: 'Пешие маршруты и ночёвки в палатках', price: 450, image: mountains },

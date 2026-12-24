@@ -1,4 +1,4 @@
-import styles from './Footer.module.css'
+import styles from './style.module.css'
 
 const Footer = ({ text, city, phone }) => {
   return (

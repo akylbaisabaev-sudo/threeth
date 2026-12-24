@@ -1,5 +1,5 @@
 import Button from '../Button/Button'
-import styles from './Card.module.css'
+import styles from './style.module.css'
 
 const Card = ({ image, name, description, price }) => {
   const showTour = () => {

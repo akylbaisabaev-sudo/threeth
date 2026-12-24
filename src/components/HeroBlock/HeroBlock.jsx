@@ -1,5 +1,5 @@
-import Button from '../../ui/Button/Button'
-import styles from './HeroBlock.module.css'
+import Button from '../Button/Button'
+import styles from './style.module.css'
 
 const HeroBlock = ({ title, text, buttonText }) => {
   const showStart = () => {

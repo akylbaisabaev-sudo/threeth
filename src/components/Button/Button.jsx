@@ -1,4 +1,4 @@
-import styles from './Button.module.css'
+import styles from './style.module.css'
 
 const Button = ({ text, onClick, variant }) => {
   return (
